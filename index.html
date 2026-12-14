@@ -611,6 +611,15 @@ dialog::backdrop{background:rgba(6,16,18,.5);backdrop-filter:blur(8px);-webkit-b
 .tool svg{width:36px;height:36px;flex:none;pointer-events:none}
 @media (max-width:560px){.tool{width:96px;height:96px;font-size:11.5px}.tool svg{width:32px;height:32px}}
 @media (prefers-reduced-motion:reduce){.mq-track[aria-hidden]{display:none}}
+
+/* experience: readable role + company above the headline */
+.chap .xp-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:14px;color:var(--fg)}
+.xp-line b{font-size:clamp(16px,1.5vw,18px);font-weight:600}
+.xp-line .dot{color:var(--acc);opacity:.7}
+.xp-co2{font-size:clamp(16px,1.5vw,18px);font-weight:600;color:var(--acc)}
+.xp-co2 a{text-decoration:none;border-bottom:1.5px solid rgba(var(--acc-rgb),.45);transition:border-color .25s}
+.xp-co2 a:hover{border-color:var(--acc)}
+.chap-meta span:not(.chap-n){font-size:13px;color:var(--fg);opacity:.75}
 </style>
 </head>
 <body>
@@ -692,7 +701,7 @@ dialog::backdrop{background:rgba(6,16,18,.5);backdrop-filter:blur(8px);-webkit-b
       <article class="chap rv">
         <div class="chap-meta"><span class="chap-n">Now</span><span>Feb 2026 — Present</span><span>Remote</span></div>
         <div class="chap-body">
-          <p class="chap-role">AI Project Manager &amp; Clinical Lead · <em><a class="co" href="https://www.ve-lyra.com" target="_blank" rel="noopener">Ve-Lyra Labs ↗</a></em></p>
+          <p class="xp-line"><b>AI Project Manager &amp; Clinical Lead</b><span class="dot">·</span><span class="xp-co2"><a class="co" href="https://www.ve-lyra.com" target="_blank" rel="noopener">Ve-Lyra Labs ↗</a></span></p>
           <h3>Standing between the clinic and the codebase.</h3>
           <p>In an early-stage startup, the job title is only a starting point. I'm the bridge between what doctors, patients and hospital teams really need and what the engineers build: writing the requirements, looking at AI-generated clinical output with a clinician's eye, and keeping several workstreams moving at once.</p>
           <p>I lead a team of four engineers alongside the founders, map how hospitals run day to day, from scheduling to pharmacy to administration, and have helped bring eight people onto the team. On the product itself I focused on the doctor side, tested every module, found bugs and explained the user experience to the engineers.</p>
@@ -703,7 +712,7 @@ dialog::backdrop{background:rgba(6,16,18,.5);backdrop-filter:blur(8px);-webkit-b
       <article class="chap rv">
         <div class="chap-meta"><span class="chap-n">Alongside</span><span>Nov 2025 — Present</span><span>Remote</span></div>
         <div class="chap-body">
-          <p class="chap-role">Product Management, Founder's Office · <em><a class="co" href="https://odigiocareers.com" target="_blank" rel="noopener">Odigio Careers ↗</a></em></p>
+          <p class="xp-line"><b>Founder's Office - Product Management</b><span class="dot">·</span><span class="xp-co2"><a class="co" href="https://odigiocareers.com" target="_blank" rel="noopener">Odigio Careers ↗</a></span></p>
           <h3>Learning product from the founder's seat.</h3>
           <p>My first formal product role, working closely with the founding team. I listened to users, read engagement data, studied competitors, and turned what I found into roadmap thinking and ideas for a smoother onboarding experience.</p>
           <div class="tags2"><span>User research</span><span>Competitor analysis</span><span>Roadmap research</span><span>Engagement data</span></div>
@@ -713,7 +722,7 @@ dialog::backdrop{background:rgba(6,16,18,.5);backdrop-filter:blur(8px);-webkit-b
       <article class="chap rv">
         <div class="chap-meta"><span class="chap-n">Before</span><span>Jul — Nov 2025</span><span>Kannur</span></div>
         <div class="chap-body">
-          <p class="chap-role">Associate Dentist · <em>Blossom Multispeciality Dental Clinic</em></p>
+          <p class="xp-line"><b>Associate Dentist</b><span class="dot">·</span><span class="xp-co2">Blossom Multispeciality Dental Clinic</span></p>
           <h3>In practice: patients, in person.</h3>
           <p>Before product, there was the chair. I cared for 150+ patients while working with specialists, nurses and front-desk teams, and learned to explain complex clinical decisions in plain language. That habit of translating is what I now bring to product work.</p>
           <div class="tags2"><span>Patient care</span><span>Clear communication</span><span>Team coordination</span></div>
@@ -723,7 +732,7 @@ dialog::backdrop{background:rgba(6,16,18,.5);backdrop-filter:blur(8px);-webkit-b
       <article class="chap rv">
         <div class="chap-meta"><span class="chap-n">Training</span><span>Apr 2024 — May 2025</span><span>Kozhikode</span></div>
         <div class="chap-body">
-          <p class="chap-role">Dental Intern · <em>Sree Anjaneya Institute of Dental Sciences</em></p>
+          <p class="xp-line"><b>Dental Intern</b><span class="dot">·</span><span class="xp-co2">Sree Anjaneya Institute of Dental Sciences</span></p>
           <h3>Learning how a hospital really runs.</h3>
           <p>Working with a team of dentists, assistants and support staff, I helped deliver coordinated care to over 300 patients. I ran daily outpatient operations, managing 10–15 consultations a day, and improved scheduling and workflow to cut average patient wait times by 20%.</p>
           <p>I also standardised patient record-keeping across 300+ cases for accuracy and continuity of care, handled urgent concerns and last-minute scheduling conflicts at peak hours, and kept to confidentiality and consent protocols throughout.</p>
